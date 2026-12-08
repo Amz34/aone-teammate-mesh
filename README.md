@@ -246,3 +246,7 @@ Distributed under the [MIT License](LICENSE). Built for production engineers, AI
 ---
 
 Part of [my always-on agent stack](https://github.com/Amz34) · [Awesome Agent Infrastructure](https://github.com/Amz34/awesome-agent-infrastructure) (135 live-checked building blocks).
+
+---
+
+**Looking for builders?** See the [White-Label RMS project brief](docs/RMS-BRIEF.md).
